@@ -11,6 +11,7 @@ const premiumSponsors = [
   { name: "Fusión", image: "/sponsors/fusion_logo.jpg", tier: "premium" },
   { name: "Coachirone", image: "/sponsors/Coachirone.jpeg", tier: "premium" },
   { name: "LabDiagnostic", image: "/sponsors/LabDiagnostic.jpeg", tier: "premium"},
+  { name: "MyF Soluciones Gastronómicas", image: "/sponsors/MyF.jpeg", tier: "premium"},
   { name: "Wild Shrimp", image: "/sponsors/WildShrimp.jpeg", tier: "premium"},
   { name: "CelularesTF", image: "/sponsors/TFC.png", tier: "premium" },
 ]
