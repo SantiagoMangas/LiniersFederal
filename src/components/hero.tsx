@@ -1,41 +1,17 @@
 "use client"
 
 import { ArrowDown } from "lucide-react"
-import { useEffect, useState } from "react"
 
 export function Hero() {
-  const [currentImage, setCurrentImage] = useState(0)
-  const images = [
-    { src: "/celebrando.jpeg", alt: "Equipo masculino celebrando" },
-    { src: "/celebrando2.jpeg", alt: "Equipo femenino celebrando" }
-  ]
-
-  useEffect(() => {
-    const interval = setInterval(() => {
-      setCurrentImage((prev) => (prev + 1) % images.length)
-    }, 5000) // Cambia cada 5 segundos
-
-    return () => clearInterval(interval)
-  }, [])
-
   return (
     <section className="relative h-screen w-full overflow-hidden bg-black">
       
       <div className="absolute inset-0">
-        {images.map((image, index) => (
-          <div
-            key={index}
-            className={`absolute inset-0 transition-opacity duration-1000 ${
-              currentImage === index ? "opacity-100" : "opacity-0"
-            }`}
-          >
-            <img 
-              src={image.src} 
-              alt={image.alt} 
-              className="h-full w-full object-cover"
-            />
-          </div>
-        ))}
+        <img
+          src="/celebrando.jpeg"
+          alt="Equipo masculino celebrando"
+          className="h-full w-full object-cover"
+        />
         
         <div className="absolute inset-0 bg-gradient-to-t from-black via-black/60 to-black/30" />
       </div>
@@ -47,7 +23,7 @@ export function Hero() {
             alt="Club Liniers" 
             className="h-8 w-8 object-contain"
           />
-          <span className="text-sm font-medium text-white">Liga Federal 2026</span>
+          <span className="text-sm font-medium text-white">Liga Federal 2027</span>
         </div>
 
         <h1 className="mb-4 text-balance text-4xl font-black uppercase leading-[1.1] tracking-tight text-white md:mb-6 md:text-7xl lg:text-8xl">
@@ -57,7 +33,7 @@ export function Hero() {
         </h1>
 
         <p className="mb-8 max-w-2xl text-pretty text-base font-medium text-white/90 md:mb-10 md:text-xl">
-          Ayudanos a representar a Bahía Blanca por sexto año consecutivo a nivel nacional. La Liga Federal Argentina de Voley 2026 es nuestro sueño y necesitamos del apoyo de toda la ciudad.
+          Ayudanos a representar a Bahía Blanca por sexto año consecutivo a nivel nacional. La Liga Federal Argentina de Voley 2027 es nuestro sueño y necesitamos del apoyo de toda la ciudad.
         </p>
 
         <div className="flex flex-col gap-3 sm:flex-row sm:gap-4">
@@ -75,21 +51,6 @@ export function Hero() {
           >
             <span className="relative z-10">Conocé Más</span>
           </button>
-        </div>
-
-        <div className="absolute bottom-16 flex gap-2 md:bottom-20">
-          {images.map((_, index) => (
-            <button
-              key={index}
-              onClick={() => setCurrentImage(index)}
-              className={`h-2 rounded-full transition-all duration-300 ${
-                currentImage === index 
-                  ? "w-8 bg-white" 
-                  : "w-2 bg-white/40 hover:bg-white/60"
-              }`}
-              aria-label={`Ver imagen ${index + 1}`}
-            />
-          ))}
         </div>
 
         <div className="absolute bottom-6 animate-bounce md:bottom-8">

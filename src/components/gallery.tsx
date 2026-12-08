@@ -34,22 +34,6 @@ interface LightboxProps {
 }
 
 const galleryData: GalleryData = {
-  femenino: [
-    { url: 'chivas/chivas(1).jpeg', alt: 'Equipo femenino 1' },
-    { url: 'chivas/chivas(2).jpeg', alt: 'Equipo femenino 2' },
-    { url: 'chivas/chivas(3).jpeg', alt: 'Equipo femenino 3' },
-    { url: 'chivas/chivas(4).jpeg', alt: 'Equipo femenino 4' },
-    { url: 'chivas/chivas(5).jpeg', alt: 'Equipo femenino 4' },
-    { url: 'chivas/chivas(6).jpeg', alt: 'Equipo femenino 4' },
-    { url: 'chivas/chivas(7).jpeg', alt: 'Equipo femenino 4' },
-    { url: 'chivas/chivas(8).jpeg', alt: 'Equipo femenino 4' },
-    { url: 'chivas/chivas(9).jpeg', alt: 'Equipo femenino 4' },
-    { url: 'chivas/chivas(10).jpeg', alt: 'Equipo femenino 4' },
-    { url: 'chivas/chivas(11).jpeg', alt: 'Equipo femenino 4' },
-    { url: 'chivas/chivas(12).jpeg', alt: 'Equipo femenino 4' },
-    { url: 'chivas/chivas(13).jpeg', alt: 'Equipo femenino 4' },
-    { url: 'chivas/chivas(15).jpeg', alt: 'Equipo femenino 4' },
-  ],
   masculino: [
     { url: 'chivos/chivos(1).jpeg', alt: 'Equipo masculino 1' },
     { url: 'chivos/chivos(2).jpeg', alt: 'Equipo masculino 2' },
@@ -135,7 +119,6 @@ const galleryData: GalleryData = {
 };
 
 const categories: Category[] = [
-  { id: 'femenino', name: 'Equipo Femenino' },
   { id: 'masculino', name: 'Equipo Masculino' },
   { id: 'entrenando', name: 'Entrenando' },
   { id: 'competencia', name: 'Competencia' },
@@ -275,7 +258,7 @@ export default function Gallery() {
       <div className="mx-auto max-w-7xl">
         <div className="mb-12 text-center">
           <h2 className="mb-4 text-balance font-sans text-4xl font-black uppercase tracking-tight text-white md:text-5xl lg:text-6xl">
-            Nuestros Equipos
+            Nuestro Equipo
           </h2>
           <div className="mx-auto h-1 w-24 bg-white" />
           <p className="mx-auto mt-6 max-w-3xl text-pretty text-lg leading-relaxed text-white/70 md:text-xl">
@@ -304,7 +287,7 @@ export default function Gallery() {
               "Representar a Bahía Blanca en la Liga Federal es el sueño de toda nuestra vida. Con el apoyo de todos,
               podemos lograrlo."
             </p>
-            <footer className="text-sm font-medium text-white/70">— Capitanes de los equipos de vóley</footer>
+            <footer className="text-sm font-medium text-white/70">— Capitán del equipo de vóley</footer>
           </blockquote>
         </div>
       </div>

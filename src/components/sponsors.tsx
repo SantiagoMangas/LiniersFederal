@@ -3,27 +3,65 @@
 import { ArrowDown, Sparkles } from "lucide-react"
 import Image from "next/image"
 
-const premiumSponsors = [
-  { name: "Inmobiliaria Tornquist", image: "/sponsors/LOGOINMOBILIARIATORNQUIST.png", tier: "premium" },
-  { name: "La Chiara", image: "/sponsors/Logo-Rosa-Transparente.png", tier: "premium" },
-  { name: "Moreno Insumos", image: "/sponsors/MorenoInsumos.jpeg", tier: "premium"},
-  { name: "Core Vascular", image: "/sponsors/LOGOCOREVASCULA.png", tier: "premium" },
-  { name: "Fusión", image: "/sponsors/fusion_logo.jpg", tier: "premium" },
-  { name: "Coachirone", image: "/sponsors/Coachirone.jpeg", tier: "premium" },
-  { name: "LabDiagnostic", image: "/sponsors/LabDiagnostic.jpeg", tier: "premium"},
-  { name: "MyF Soluciones Gastronómicas", image: "/sponsors/MyF.jpeg", tier: "premium"},
-  { name: "Wild Shrimp", image: "/sponsors/WildShrimp.jpeg", tier: "premium"},
-  { name: "CelularesTF", image: "/sponsors/TFC.png", tier: "premium" },
+type Sponsor = {
+  name: string
+  tier: "premium" | "standard"
+  image?: string
+}
+
+const premiumSponsors: Sponsor[] = [
+  {
+    name: "Inmobiliaria Tornquist",
+    tier: "premium",
+    image: "/sponsors/LOGOINMOBILIARIATORNQUIST.png",
+  },
+  {
+    name: "Coachirone",
+    tier: "premium",
+    image: "/sponsors/Coachirone.jpeg",
+  },
+  {
+    name: "Sincro Sur S.A.",
+    tier: "premium",
+    image: "/sponsors/SincroSur.jpg",
+  },
 ]
 
-const standardSponsors = [
-  { name: "YPF Agro", image: "/sponsors/YPFAgro.png", tier: "standard" },
-  { name: "Complejo Darregueira", image: "/sponsors/ComplejoDarregueira.jpeg", tier: "standard" },
-  { name: "Points", image: "/sponsors/Points.png", tier: "standard" },
-  { name: "Complejo Darregueira", image: "/sponsors/ComplejoDarregueira.jpeg", tier: "standard" },
-  { name: "YPF Agro", image: "/sponsors/YPFAgro.png", tier: "standard" },
-  { name: "Points", image: "/sponsors/Points.png", tier: "standard" },
+const standardSponsors: Sponsor[] = [
+  { name: "Próximamente", tier: "standard" },
+  { name: "Próximamente", tier: "standard" },
+  { name: "Próximamente", tier: "standard" },
 ]
+
+function SponsorLogo({
+  sponsor,
+  width,
+  height,
+  className,
+}: {
+  sponsor: Sponsor
+  width: number
+  height: number
+  className?: string
+}) {
+  if (sponsor.image) {
+    return (
+      <Image
+        src={sponsor.image}
+        alt={sponsor.name}
+        width={width}
+        height={height}
+        className={className}
+      />
+    )
+  }
+
+  return (
+    <span className="text-center text-sm font-medium text-black/40 md:text-base">
+      Logo próximamente
+    </span>
+  )
+}
 
 export function Sponsors() {
   return (
@@ -73,9 +111,8 @@ export function Sponsors() {
                   </div>
                   
                   <div className="relative z-10 w-full h-full p-2 md:p-4 flex items-center justify-center">
-                    <Image
-                      src={sponsor.image || "/placeholder.svg"}
-                      alt={sponsor.name}
+                    <SponsorLogo
+                      sponsor={sponsor}
                       width={384}
                       height={208}
                       className="object-contain w-full h-full"
@@ -117,9 +154,8 @@ export function Sponsors() {
                                  overflow-hidden group"
                       >
                         <div className="w-full h-full p-2 flex items-center justify-center">
-                          <Image
-                            src={sponsor.image || "/placeholder.svg"}
-                            alt={sponsor.name}
+                          <SponsorLogo
+                            sponsor={sponsor}
                             width={256}
                             height={160}
                             className="object-contain w-full h-full group-hover:scale-110 transition-transform duration-300"
