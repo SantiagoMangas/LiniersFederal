@@ -1,8 +1,8 @@
 import { Plane, Hotel, Shirt, TrendingUp } from "lucide-react"
 import {Card} from "../components/card"
 
-const FUNDRAISING_GOAL = 28_000_000
-const FUNDRAISING_RAISED = 0
+const FUNDRAISING_GOAL = 22_000_000
+const FUNDRAISING_RAISED = 14_000_000
 
 export function Desafio() {
   const progressPercent =
@@ -45,7 +45,12 @@ export function Desafio() {
         </div>
         <div className="rounded-2xl border border-white/20 bg-white/5 p-6 md:p-8 backdrop-blur-sm transition-all hover:bg-white/10">
           <div className="mb-6 flex flex-col gap-4 md:flex-row md:items-center md:justify-between md:gap-0">
-            <h3 className="text-xl font-bold text-white md:text-2xl">Meta de Recaudación</h3>
+            <div>
+              <h3 className="text-xl font-bold text-white md:text-2xl">Meta de Recaudación</h3>
+              <p className="mt-1 text-sm text-white/60">
+                Recaudado: ${FUNDRAISING_RAISED.toLocaleString("es-AR")} de ${FUNDRAISING_GOAL.toLocaleString("es-AR")}
+              </p>
+            </div>
             <p className="text-2xl font-black text-white md:text-3xl">
               ${FUNDRAISING_GOAL.toLocaleString("es-AR")}
             </p>
