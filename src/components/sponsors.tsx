@@ -16,11 +16,6 @@ const premiumSponsors: Sponsor[] = [
     image: "/sponsors/LOGOINMOBILIARIATORNQUIST.png",
   },
   {
-    name: "Coachirone",
-    tier: "premium",
-    image: "/sponsors/Coachirone.jpeg",
-  },
-  {
     name: "Sincro Sur S.A.",
     tier: "premium",
     image: "/sponsors/SincroSur.jpg",
