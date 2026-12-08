@@ -101,33 +101,33 @@ export function Donation() {
             <h3 className="mb-4 text-center text-2xl font-bold text-black">Sponsor</h3>
             <div className="mb-8 space-y-4">
               <a 
-                href="https://wa.me/5492915093873?text=Hola,%20quiero%20ser%20sponsor%20Bronce%20($100.000)%20y%20aparecer%20en%20redes%20sociales" 
+                href="https://wa.me/5492915093873?text=Hola,%20quiero%20ser%20sponsor%20Bronce%20($350.000)%20y%20aparecer%20en%20redes%20sociales" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="block rounded-lg bg-secondary p-4 hover:bg-black hover:text-white transition-colors duration-300 cursor-pointer group"
               >
                 <p className="mb-1 font-bold text-black group-hover:text-white">Bronce</p>
-                <p className="text-2xl font-black text-black group-hover:text-white">$100.000</p>
+                <p className="text-2xl font-black text-black group-hover:text-white">$350.000</p>
                 <p className="text-sm text-muted-foreground group-hover:text-white/70">Logo en redes sociales</p>
               </a>
               <a 
-                href="https://wa.me/5492915093873?text=Hola,%20quiero%20ser%20sponsor%20Plata%20($250.000)%20y%20aparecer%20en%20la%20indumentaria" 
+                href="https://wa.me/5492915093873?text=Hola,%20quiero%20ser%20sponsor%20Plata%20($500.000)%20y%20aparecer%20en%20la%20indumentaria" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="block rounded-lg bg-secondary p-4 hover:bg-black hover:text-white transition-colors duration-300 cursor-pointer group"
               >
                 <p className="mb-1 font-bold text-black group-hover:text-white">Plata</p>
-                <p className="text-2xl font-black text-black group-hover:text-white">$250.000</p>
+                <p className="text-2xl font-black text-black group-hover:text-white">$500.000</p>
                 <p className="text-sm text-muted-foreground group-hover:text-white/70">Logo en indumentaria</p>
               </a>
               <a 
-                href="https://wa.me/5492915093873?text=Hola,%20quiero%20ser%20sponsor%20Oro%20($500.000+)%20como%20sponsor%20principal" 
+                href="https://wa.me/5492915093873?text=Hola,%20quiero%20ser%20sponsor%20Oro%20($1.000.000)%20como%20sponsor%20principal" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="block rounded-lg bg-black p-4 text-white hover:bg-black/90 transition-colors duration-300 cursor-pointer"
               >
                 <p className="mb-1 font-bold">Oro</p>
-                <p className="text-2xl font-black">$500.000+</p>
+                <p className="text-2xl font-black">$1.000.000</p>
                 <p className="text-sm text-white/70">Sponsor principal (valido en cuotas)</p>
               </a>
             </div>
