@@ -6,6 +6,7 @@ import { ChevronLeft, ChevronRight, X } from 'lucide-react';
 interface GalleryImage {
   url: string;
   alt: string;
+  objectPosition?: string;
 }
 
 interface Category {
@@ -63,6 +64,17 @@ const galleryData: GalleryData = {
     { url: '/entrenando/entrenando(13).jpeg', alt: 'Entrenando 13' }
   ],
   competencia: [
+    { url: '/competencia/competencia(26).jpeg', alt: 'Competencia 26' },
+    {
+      url: '/competencia/competencia(27).jpeg',
+      alt: 'Competencia 27',
+      objectPosition: 'center 76%',
+    },
+    {
+      url: '/competencia/competencia(28).jpeg',
+      alt: 'Competencia 28',
+      objectPosition: 'center 68%',
+    },
     { url: '/competencia/competencia(1).jpeg', alt: 'Competencia 1' },
     { url: '/competencia/competencia(2).jpeg', alt: 'Competencia 2' },
     { url: '/competencia/competencia(3).jpeg', alt: 'Competencia 3' },
@@ -144,6 +156,11 @@ function ImageCarousel({ images, onImageClick }: ImageCarouselProps) {
           src={images[currentIndex].url}
           alt={images[currentIndex].alt}
           className="h-full w-full object-cover cursor-pointer"
+          style={
+            images[currentIndex].objectPosition
+              ? { objectPosition: images[currentIndex].objectPosition }
+              : undefined
+          }
           onClick={() => onImageClick(images, currentIndex)}
         />
         <div className="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors" />
