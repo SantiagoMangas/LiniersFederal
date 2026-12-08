@@ -25,6 +25,11 @@ const premiumSponsors: Sponsor[] = [
     tier: "premium",
     image: "/sponsors/IngenieriaHumana.jpg",
   },
+  {
+    name: "TanoCar automotores",
+    tier: "premium",
+    image: "/sponsors/TanoCar.jpg",
+  },
 ]
 
 const standardSponsors: Sponsor[] = [
