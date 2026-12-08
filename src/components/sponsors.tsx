@@ -65,7 +65,7 @@ function SponsorLogo({
 
 export function Sponsors() {
   return (
-    <section className="relative py-12 md:py-16 bg-black border-t border-b border-white/10">
+    <section id="sponsors" className="relative py-12 md:py-16 bg-black border-t border-b border-white/10">
       <div className="container mx-auto px-4">
         <h2 className="text-2xl md:text-3xl font-bold text-center mb-2 text-white">
           Nuestros Sponsors

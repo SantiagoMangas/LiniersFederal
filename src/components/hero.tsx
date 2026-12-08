@@ -33,7 +33,7 @@ export function Hero() {
         </h1>
 
         <p className="mb-8 max-w-2xl text-pretty text-base font-medium text-white/90 md:mb-10 md:text-xl">
-          Ayudanos a representar a Bahía Blanca por sexto año consecutivo a nivel nacional. La Liga Federal Argentina de Voley 2027 es nuestro sueño y necesitamos del apoyo de toda la ciudad.
+          Ayudanos a representar a Bahía Blanca en nuestro séptimo viaje federal a nivel nacional. La Liga Federal Argentina de Voley 2027 es nuestro sueño y necesitamos del apoyo de toda la ciudad.
         </p>
 
         <div className="flex flex-col gap-3 sm:flex-row sm:gap-4">
