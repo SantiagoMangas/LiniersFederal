@@ -33,6 +33,9 @@ const standardSponsors: Sponsor[] = [
   { name: "Próximamente", tier: "standard" },
 ]
 
+const SPONSOR_MARQUEE_COPIES = 4
+const marqueeSponsors = Array.from({ length: SPONSOR_MARQUEE_COPIES }, () => standardSponsors).flat()
+
 function SponsorLogo({
   sponsor,
   width,
@@ -138,39 +141,28 @@ export function Sponsors() {
             {/* Fade gradients */}
             <div className="absolute left-0 top-0 bottom-0 w-20 bg-gradient-to-r from-black to-transparent z-10 pointer-events-none" />
             <div className="absolute right-0 top-0 bottom-0 w-20 bg-gradient-to-l from-black to-transparent z-10 pointer-events-none" />
-            
-            <div className="overflow-x-auto overflow-y-hidden scrollbar-hide touch-pan-x">
-              <div className="flex gap-8 animate-scroll hover:animation-paused">
-                {[...Array(3)].map((_, setIndex) => (
-                  standardSponsors.map((sponsor, index) => (
-                    <div
-                      key={`set-${setIndex}-${index}`}
-                      className="flex-shrink-0 flex flex-col items-center"
-                    >
-                      <div className="w-52 h-32 md:w-64 md:h-40 bg-white/90 hover:bg-white 
-                                 rounded-lg flex items-center justify-center
-                                 border-2 border-white/30 hover:border-white
-                                 hover:scale-105 transition-all duration-300 shadow-lg 
-                                 overflow-hidden group"
-                      >
-                        <div className="w-full h-full p-2 flex items-center justify-center">
-                          <SponsorLogo
-                            sponsor={sponsor}
-                            width={256}
-                            height={160}
-                            className="object-contain w-full h-full group-hover:scale-110 transition-transform duration-300"
-                          />
-                        </div>
-                      </div>
-                      
-                      {/* Sponsor Name */}
-                      <p className="text-center text-white/70 font-medium mt-2 text-xs md:text-sm">
-                        {sponsor.name}
-                      </p>
+
+            <div className="sponsor-marquee-track flex gap-8">
+              {marqueeSponsors.map((sponsor, index) => (
+                <div
+                  key={`marquee-${index}`}
+                  className="flex w-52 shrink-0 flex-col items-center md:w-64"
+                >
+                  <div className="flex h-32 w-full items-center justify-center rounded-lg border-2 border-white/30 bg-white/90 shadow-lg md:h-40">
+                    <div className="flex h-full w-full items-center justify-center p-2">
+                      <SponsorLogo
+                        sponsor={sponsor}
+                        width={256}
+                        height={160}
+                        className="h-full w-full object-contain"
+                      />
                     </div>
-                  ))
-                ))}
-              </div>
+                  </div>
+                  <p className="mt-2 text-center text-xs font-medium text-white/70 md:text-sm">
+                    {sponsor.name}
+                  </p>
+                </div>
+              ))}
             </div>
           </div>
         </div>
@@ -198,45 +190,6 @@ export function Sponsors() {
           </div>
         </div>
       </div>
-
-      <style jsx>{`
-        @keyframes scroll {
-          0% {
-            transform: translateX(0);
-          }
-          100% {
-            transform: translateX(calc(-1 * (208px + 32px) * 6));
-          }
-        }
-        
-        @media (min-width: 768px) {
-          @keyframes scroll {
-            0% {
-              transform: translateX(0);
-            }
-            100% {
-              transform: translateX(calc(-1 * (256px + 32px) * 6));
-            }
-          }
-        }
-        
-        .animate-scroll {
-          animation: scroll 20s linear infinite;
-        }
-        
-        .hover\\:animation-paused:hover {
-          animation-play-state: paused;
-        }
-        
-        .scrollbar-hide {
-          -ms-overflow-style: none;
-          scrollbar-width: none;
-        }
-        
-        .scrollbar-hide::-webkit-scrollbar {
-          display: none;
-        }
-      `}</style>
     </section>
   )
 }

@@ -25,3 +25,19 @@ body {
   color: var(--foreground);
   font-family: var(--font-inter), "Inter", sans-serif;
 }
+
+/* 4 copias en el track → -25% = un loop perfecto */
+@keyframes sponsor-marquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-25%, 0, 0);
+  }
+}
+
+.sponsor-marquee-track {
+  width: max-content;
+  animation: sponsor-marquee 32s linear infinite;
+  will-change: transform;
+}
