@@ -25,6 +25,11 @@ const premiumSponsors: Sponsor[] = [
     tier: "premium",
     image: "/sponsors/SincroSur.jpg",
   },
+  {
+    name: "Ingeniería Humana",
+    tier: "premium",
+    image: "/sponsors/IngenieriaHumana.jpg",
+  },
 ]
 
 const standardSponsors: Sponsor[] = [
