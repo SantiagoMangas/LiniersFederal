@@ -5,7 +5,7 @@ import { useState } from "react"
 
 export function Donation() {
   const [copied, setCopied] = useState(false)
-  const alias = "liniersfederal2026"
+  const alias = "liniersfederal2027"
 
   const handleCopy = async () => {
     try {

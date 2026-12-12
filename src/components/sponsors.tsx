@@ -33,7 +33,11 @@ const premiumSponsors: Sponsor[] = [
 ]
 
 const standardSponsors: Sponsor[] = [
-  { name: "Próximamente", tier: "standard" },
+  {
+    name: "Pizzahia",
+    tier: "standard",
+    image: "/sponsors/Pizzahia.jpg",
+  },
   { name: "Próximamente", tier: "standard" },
   { name: "Próximamente", tier: "standard" },
 ]
