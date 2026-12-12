@@ -2,7 +2,7 @@ import { Plane, Hotel, Shirt, TrendingUp } from "lucide-react"
 import {Card} from "../components/card"
 
 const FUNDRAISING_GOAL = 22_000_000
-const FUNDRAISING_RAISED = 14_000_000
+const FUNDRAISING_RAISED = 7_000_000
 
 export function Desafio() {
   const progressPercent =
@@ -48,7 +48,7 @@ export function Desafio() {
             <div>
               <h3 className="text-xl font-bold text-white md:text-2xl">Meta de Recaudación</h3>
               <p className="mt-1 text-sm text-white/60">
-                Recaudado: ${FUNDRAISING_RAISED.toLocaleString("es-AR")} de ${FUNDRAISING_GOAL.toLocaleString("es-AR")}
+                Recaudado: ${FUNDRAISING_RAISED.toLocaleString("es-AR")} de ${FUNDRAISING_GOAL.toLocaleString("es-AR")} — faltan ${(FUNDRAISING_GOAL - FUNDRAISING_RAISED).toLocaleString("es-AR")}
               </p>
             </div>
             <p className="text-2xl font-black text-white md:text-3xl">
