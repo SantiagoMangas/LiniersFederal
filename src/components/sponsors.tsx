@@ -103,13 +103,6 @@ export function Sponsors() {
 
         {/* Premium Sponsors */}
         <div className="mb-6">
-          <div className="mb-6 flex items-center justify-center gap-4">
-            <span className="h-px w-10 bg-white/35 md:w-14" aria-hidden />
-            <h3 className="text-xl font-semibold tracking-wide text-white/90 uppercase">
-              Sponsors Premium
-            </h3>
-            <span className="h-px w-10 bg-white/35 md:w-14" aria-hidden />
-          </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 max-w-5xl mx-auto">
             {premiumSponsors.map((sponsor, index) => (
               <div
