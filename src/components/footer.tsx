@@ -13,6 +13,7 @@ export default function Footer() {
   const quickLinks = [
     { name: "Inicio", link: "#" },
     { name: "Equipo", link: "#gallery" },
+    { name: "Rifas", link: "#rifas" },
     { name: "Sponsors", link: "#sponsors" },
     { name: "Contacto", link: "#contact" }
   ]

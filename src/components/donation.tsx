@@ -167,21 +167,6 @@ export function Donation() {
             </a>
           </div>
         </div>
-
-        <div className="mt-12 text-center">
-          <div className="rounded-xl border-2 border-black bg-black p-8 text-white">
-            <h3 className="mb-3 text-2xl font-bold">¿Tenés dudas sobre cómo donar?</h3>
-            <p className="mb-6 text-pretty text-white/80">Contáctanos por WhatsApp y te ayudamos con el proceso</p>
-            <a 
-              href="https://wa.me/5492915093873?text=Hola,%20tengo%20dudas%20sobre%20cómo%20donar" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="inline-block bg-white text-black hover:bg-white/90 font-bold px-6 py-3 rounded-sm cursor-pointer transition-colors duration-300"
-            >
-              Hablar por WhatsApp
-            </a>
-          </div>
-        </div>
       </div>
     </section>
   )

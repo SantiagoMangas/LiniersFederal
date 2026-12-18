@@ -74,37 +74,7 @@ export default function Contact() {
             )
           })}
         </div>
-        <div className="group relative overflow-hidden rounded-2xl border-2 border-black bg-white p-8 shadow-xl transition-all duration-300 hover:shadow-2xl">
-          {/* Animated background pattern */}
-          <div className="absolute inset-0 opacity-0 transition-opacity duration-500 group-hover:opacity-100">
-            <div className="absolute inset-0 bg-gradient-to-br from-black/5 to-transparent" />
-          </div>
-
-          <div className="relative z-10">
-            <div className="mb-4 inline-flex items-center gap-3 rounded-full bg-black px-5 py-2">
-              <img 
-                src="/Liniers_BB.png" 
-                alt="Club Liniers" 
-                className="h-6 w-6 object-contain"
-              />
-              <p className="text-sm font-medium uppercase tracking-wide text-white">
-                Club Liniers
-              </p>
-            </div>
-            <p className="mb-4 text-2xl font-bold text-black md:text-3xl">
-              Bahía Blanca, Buenos Aires
-            </p>
-            <p className="text-pretty leading-relaxed text-gray-700">
-              Unidos por el vóley, unidos por Bahía Blanca, unidos por el sueño federal
-            </p>
-          </div>
-
-          {/* Decorative corner elements */}
-          <div className="absolute top-0 left-0 h-2 w-16 bg-black transition-all duration-300 group-hover:w-24" />
-          <div className="absolute bottom-0 right-0 h-2 w-16 bg-black transition-all duration-300 group-hover:w-24" />
-        </div>
       </div>
-
       <style jsx>{`
         @keyframes fade-in {
           from {

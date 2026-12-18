@@ -1,6 +1,6 @@
 "use client"
 
-import { ArrowDown, Sparkles } from "lucide-react"
+import { ArrowDown } from "lucide-react"
 import Image from "next/image"
 
 type Sponsor = {
@@ -29,6 +29,21 @@ const premiumSponsors: Sponsor[] = [
     name: "TanoCar automotores",
     tier: "premium",
     image: "/sponsors/TanoCar.jpg",
+  },
+  {
+    name: "AM Propiedades",
+    tier: "premium",
+    image: "/sponsors/AMPropiedades.jpg",
+  },
+  {
+    name: "Transporte Lapiru SRL",
+    tier: "premium",
+    image: "/sponsors/TransporteLapiru.jpg",
+  },
+  {
+    name: "Museo del Mate",
+    tier: "premium",
+    image: "/sponsors/MuseoDelMate.jpg",
   },
 ]
 
@@ -88,10 +103,12 @@ export function Sponsors() {
 
         {/* Premium Sponsors */}
         <div className="mb-6">
-          <div className="flex items-center justify-center gap-2 mb-6">
-            <Sparkles className="w-5 h-5 text-yellow-400" />
-            <h3 className="text-xl font-semibold text-white/90">Sponsors Premium</h3>
-            <Sparkles className="w-5 h-5 text-yellow-400" />
+          <div className="mb-6 flex items-center justify-center gap-4">
+            <span className="h-px w-10 bg-white/35 md:w-14" aria-hidden />
+            <h3 className="text-xl font-semibold tracking-wide text-white/90 uppercase">
+              Sponsors Premium
+            </h3>
+            <span className="h-px w-10 bg-white/35 md:w-14" aria-hidden />
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 max-w-5xl mx-auto">
             {premiumSponsors.map((sponsor, index) => (
