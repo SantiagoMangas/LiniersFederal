@@ -162,7 +162,7 @@ export function Rifas() {
                 <div className="flex items-center gap-2 text-center md:text-left">
                   <Plus className="h-5 w-5 shrink-0 text-black" />
                   <p className="text-sm font-semibold text-muted-foreground">
-                    Y +{extraPrizesCount} premios más, muy pronto
+                    Y muchísimos más premios
                   </p>
                 </div>
               </div>
